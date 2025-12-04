@@ -1,0 +1,37 @@
+#logo_header {
+    display: flex;
+    padding: 24px 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    align-self: stretch;
+}
+
+.nav {
+    width: 1184px;
+    height: 40.002px;
+    display: flex;
+    align-items: left;
+}
+
+@media screen and (max-width: 1024px) {
+    .nav {
+        width: 100%;
+        padding: 0 24px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+
+    #logo_header {  
+        padding: 8px 0px;
+
+    }
+    .nav img {
+        width: 120px;
+        height: auto;
+        display: flex;
+
+    }
+
+}
